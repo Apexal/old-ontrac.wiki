@@ -3,4 +3,8 @@ In a high school far far away (downtown), a young boy named Frank decided to try
 
 However, this contentedness did not last long. Frank still had to type out his homework in the same way every day right after school, for his program could only view it. So he worked long and hard to learn more Java and allow him to do everything he needed from the GUI he made. ***And it eventually worked.*** He could add, remove, and toggle assignments all from this little Java Swing GUI. Once again, all was well.
 
-At this point, my little personal project became known as... ***Homeworker***. Not very creative, I know.
+At this point, my little personal project became known as... **Homeworker**. Not very creative, I know.
+
+
+
+**To be continued...**
