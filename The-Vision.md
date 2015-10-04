@@ -1,4 +1,3 @@
-# The Vision #
 First it was a homework list. Then it was a homework tracker. Then it became an online homework tracker for my advisement. Then it became a website with user accounts for my advisement. Then it became a online way to track homework and notes and grades with user accounts for my advisement.
 
 
